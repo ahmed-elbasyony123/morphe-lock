@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Aceasta include ID-ul tău privat de utilizator. Asigură-te că distribui asta cu înțelepciune"</string>
   <string name="morphe_sb_settings_import_successful">Setări importate cu succes</string>
   <string name="morphe_sb_settings_import_failed">Nu s-a putut importa: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Unele setări nu au putut fi importate:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Nu s-a putut exporta: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Setările tale conțin un ID de utilizator SponsorBlock privat.
 

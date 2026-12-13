@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 ເຊິ່ງລວມມີ ID ຜູ້ໃຊ້ສ່ວນຕົວຂອງທ່ານ. ກະລຸນາແບ່ງປັນຂໍ້ມູນນີ້ຢ່າງລະມັດລະວັງ"</string>
   <string name="morphe_sb_settings_import_successful">ນຳເຂົ້າການຕັ້ງຄ່າສຳເລັດແລ້ວ</string>
   <string name="morphe_sb_settings_import_failed">ນຳເຂົ້າບໍ່ສຳເລັດ: %s</string>
+  <string name="morphe_sb_settings_import_partial">"ບາງການຕັ້ງຄ່າບໍ່ສາມາດນຳເຂົ້າມາໄດ້:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">ສົ່ງອອກບໍ່ສຳເລັດ: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"ການຕັ້ງຄ່າຂອງທ່ານມີ ID ຜູ້ໃຊ້ SponsorBlock ສ່ວນຕົວ.
 

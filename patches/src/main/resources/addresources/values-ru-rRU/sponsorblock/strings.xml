@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 В ней содержится ваш личный идентификатор пользователя. Будьте осторожны при ее распространении"</string>
   <string name="morphe_sb_settings_import_successful">Настройки успешно импортированы</string>
   <string name="morphe_sb_settings_import_failed">Не удалось импортировать: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Не удалось импортировать некоторые настройки:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Не удалось экспортировать: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"В ваших настройках указан личный ID пользователя SponsorBlock.
 

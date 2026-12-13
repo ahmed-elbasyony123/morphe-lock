@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Ez magában foglalja a privát felhasználói azonosítóját. Gondosan ossza meg"</string>
   <string name="morphe_sb_settings_import_successful">A beállítások sikeresen importálva</string>
   <string name="morphe_sb_settings_import_failed">Nem sikerült importálni: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Néhány beállítás nem importálható volt:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Nem sikerült exportálni: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"A beállítások tartalmaznak egy privát SponsorBlock felhasználói azonosítót.
 

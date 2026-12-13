@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 นี่รวมถึงรหัสผู้ใช้ส่วนตัวของคุณ ตรวจสอบให้แน่ใจว่าคุณแชร์สิ่งนี้อย่างระมัดระวัง"</string>
   <string name="morphe_sb_settings_import_successful">การตั้งค่าถูกนำเข้าเรียบร้อยแล้ว</string>
   <string name="morphe_sb_settings_import_failed">ไม่สามารถนำเข้าได้: %s</string>
+  <string name="morphe_sb_settings_import_partial">"ไม่สามารถนำเข้าการตั้งค่าบางรายการได้:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">ไม่สามารถส่งออกได้: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"การตั้งค่าของคุณมีรหัสผู้ใช้ SponsorBlock ที่เป็นส่วนตัว
 

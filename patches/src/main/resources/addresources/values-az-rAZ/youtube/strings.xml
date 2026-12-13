@@ -512,6 +512,9 @@ Bunu düzəltmək üçün 'Video yayımlarını saxtalaşdır'-ı aktivləşdir 
   <string name="morphe_seekbar_thumbnail_heatmap_peak_point">Ən çox təkrar oynadılan</string>
   <string name="morphe_seekbar_thumbnail_preview_title">Çəkmə cizgisinin miniatürlərini aktiv et</string>
   <string name="morphe_seekbar_thumbnail_preview_summary">Çəkmə cizgisin sürükləyərkən video miniatürün göstərir</string>
+  <!-- interaction.sleeptimer.sleepTimerButtonPatch -->
+  <string name="morphe_sleep_timer_button_not_available_toast">Yuxu taymeri bu video üçün əlçatmazdır</string>
+  <string name="morphe_sleep_timer_button_title">Yuxu taymeri düyməsini göstər</string>
   <!-- interaction.swipecontrols.swipeControlsPatch -->
   <string name="morphe_swipe_zones_category_title">Zonalar</string>
   <string name="morphe_swipe_seek_category_title">Axtarış</string>
@@ -710,7 +713,6 @@ Tənzimləmələrə daxil olmaq üçün Naviqasiya → Alət Cərgəsi → Tənz
   <string name="morphe_player_buttons_layout_summary">Düymələri pleyerin yuxarı və ya aşağı hissəsinə köçürmək üçün sürüşdürün</string>
   <string name="morphe_player_buttons_layout_empty">Mövqeyini seçmək üçün düyməni aktivləşdirin</string>
   <string name="morphe_player_buttons_layout_overlapping">Bir sətirdə çox sayda düymə var, bəziləri üst-üstə düşür</string>
-  <string name="morphe_player_buttons_layout_old_style">Köhnə üslublu düymələr köçürülə bilməz</string>
   <string name="morphe_player_buttons_layout_move_left">Sola hərəkət et</string>
   <string name="morphe_player_buttons_layout_move_right">Sağa hərəkət et</string>
   <string name="morphe_hide_autoplay_button_title">Avtomatik oynatma düyməsini gizlət</string>

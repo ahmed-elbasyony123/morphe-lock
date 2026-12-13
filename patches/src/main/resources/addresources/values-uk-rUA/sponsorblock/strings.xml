@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Містить ваш приватний ідентифікатор користувача. Будьте обережні, коли ділитеся ним"</string>
   <string name="morphe_sb_settings_import_successful">Налаштування успішно імпортовано</string>
   <string name="morphe_sb_settings_import_failed">Не вдалося імпортувати: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Не вдалося імпортувати деякі налаштування:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Не вдалося експортувати: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Ваші налаштування містять особистий ID користувача SponsorBlock.
 

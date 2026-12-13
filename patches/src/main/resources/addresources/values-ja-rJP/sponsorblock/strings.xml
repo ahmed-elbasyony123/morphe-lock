@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 この JSON テキストには非公開ユーザー ID が含まれています。このテキストを共有する際は十分注意してください"</string>
   <string name="morphe_sb_settings_import_successful">設定のインポートに成功しました</string>
   <string name="morphe_sb_settings_import_failed">インポートに失敗しました: %s</string>
+  <string name="morphe_sb_settings_import_partial">"一部の設定をインポートできませんでした:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">エクスポートに失敗しました: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"設定にはプライベートな SponsorBlock ユーザー ID が含まれています。
 

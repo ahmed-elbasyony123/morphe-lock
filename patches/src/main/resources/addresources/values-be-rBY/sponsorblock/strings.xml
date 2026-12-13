@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Гэта ўключае ваш прыватны ідэнтыфікатар карыстальніка. Будзьце ўважлівыя пры яго перадачы"</string>
   <string name="morphe_sb_settings_import_successful">Налады паспяхова імпартаваны</string>
   <string name="morphe_sb_settings_import_failed">Не ўдалося імпартаваць: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Некаторыя налады не ўдалося імпартаваць:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Не ўдалося экспартаваць: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Вашы налады змяшчаюць прыватны ідэнтыфікатар карыстальніка SponsorBlock.
 

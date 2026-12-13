@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Սա ներառում է ձեր անձնական օգտատիրոջ ID-ն: Համոզվեք, որ կիսվում եք դրանով խոհեմությամբ"</string>
   <string name="morphe_sb_settings_import_successful">Կարգավորումները հաջողությամբ ներմուծվեցին</string>
   <string name="morphe_sb_settings_import_failed">Ներմուծումը ձախողվեց՝ %s</string>
+  <string name="morphe_sb_settings_import_partial">"Որոշ կարգավորումներ չհաջողվեց ներմուծել
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Արտահանումը ձախողվեց՝ %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Ձեր կարգավորումները պարունակում են SponsorBlock-ի մասնավոր օգտատիրոջ ID-ն
 

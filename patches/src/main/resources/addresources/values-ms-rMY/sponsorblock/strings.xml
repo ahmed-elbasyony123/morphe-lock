@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Ini termasuk ID pengguna peribadi anda. Pastikan anda berkongsi ini dengan bijak"</string>
   <string name="morphe_sb_settings_import_successful">Tetapan telah diimport dengan jayanya</string>
   <string name="morphe_sb_settings_import_failed">Gagal untuk mengimport: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Beberapa tetapan tidak dapat diimport:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Gagal untuk mengeksport: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Tetapan anda mengandungi ID pengguna SponsorBlock peribadi.
 

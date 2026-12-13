@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Áirítear leis seo d’aitheantas úsáideora príobháideach. Bí cinnte é seo a roinnt go ciallmhar"</string>
   <string name="morphe_sb_settings_import_successful">D\'éirigh leis na socruithe a iompórtáil</string>
   <string name="morphe_sb_settings_import_failed">Theip ar iompórtáil: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Ní féidir le cuid tábhairt isteach a dhéanamh ar roghanna:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Theip ar easpórtáil: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Tá aitheantas úsáideora príobháideach SponsorBlock i do shocruithe.
 

@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Tai apima jūsų privatų vartotojo ID. Dalinkitės ja apgalvotai"</string>
   <string name="morphe_sb_settings_import_successful">Nustatymai sėkmingai importuoti</string>
   <string name="morphe_sb_settings_import_failed">Nepavyko importuoti: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Nepavyko importuoti kai kurių nustatymų:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Nepavyko eksportuoti: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Jūsų nustatymuose yra privatus „SponsorBlock“ vartotojo ID.
 

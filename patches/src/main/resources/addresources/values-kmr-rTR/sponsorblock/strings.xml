@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Ev ID-ya bikarhênerê we ya taybet dihewîne. Bi baldarî parve bike"</string>
   <string name="morphe_sb_settings_import_successful">Mîheng bi serkeftî hatin importkirin</string>
   <string name="morphe_sb_settings_import_failed">Importkirin neserket: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Hinek mînasandin nekarin werin împortkirin:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Exportkirin neserket: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Mîhengên we ID-ya bikarhênerê SponsorBlock ya taybet dihewîne.
 

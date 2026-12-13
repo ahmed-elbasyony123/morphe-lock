@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Þetta inniheldur einkvæmt notendaauðkenni þitt. Deildu því með varúð"</string>
   <string name="morphe_sb_settings_import_successful">Stillingar fluttar inn</string>
   <string name="morphe_sb_settings_import_failed">Innflutningur mistókst: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Sumum stillingum tókst ekki að flytja inn:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Útflutningur mistókst: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Stillingar þínar innihalda einkvæmt SponsorBlock-notendaauðkenni.
 

@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Bu, özel kullanıcı kimliğinizi içerir. Bunu paylaşırken dikkatli olun"</string>
   <string name="morphe_sb_settings_import_successful">Ayarlar başarıyla içe aktarıldı</string>
   <string name="morphe_sb_settings_import_failed">İçe aktarılamadı: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Bazı ayarlar içe aktarılamadı:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Dışa aktarılamadı: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Ayarlarınız özel bir SponsorBlock kullanıcı kimliği içeriyor.
 

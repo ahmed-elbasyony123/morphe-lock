@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Бұған сіздің жеке пайдаланушы ID-іңіз кіреді. Оны абайлап бөлісіңіз"</string>
   <string name="morphe_sb_settings_import_successful">Баптаулар сәтті импортталды</string>
   <string name="morphe_sb_settings_import_failed">Импорттау сәтсіз аяқталды: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Кейбір параметрлерді импорттау мүмкін болмады:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Экспорт сәтсіз аяқталды: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Баптауларыңызда жеке SponsorBlock пайдаланушы ID-і бар.
 

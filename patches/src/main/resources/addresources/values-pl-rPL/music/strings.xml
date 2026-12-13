@@ -930,8 +930,8 @@ Wymagane ciasteczka: SID, HSID, SSID, SAPISID, __Secure-3PAPISID, __Secure-1PAPI
   <string name="morphe_music_lyrics_import_ttml">Importuj plik TTML</string>
   <string name="morphe_music_lyrics_import_ttml_success">Zaimportowano tekst utworu z pliku</string>
   <string name="morphe_music_lyrics_import_ttml_invalid">Plik nie zawiera tekstu w formacie TTML</string>
-  <string name="morphe_music_lyrics_import_ttml_cleared">Wycofano zaimportowane teksty piosenek</string>
-  <string name="morphe_music_lyrics_import_ttml_clear_failed">Nie udało się wycofać zaimportowanych tekstów piosenek</string>
+  <string name="morphe_music_lyrics_import_ttml_cleared">Wyczyszczono zaimportowany tekst utworu</string>
+  <string name="morphe_music_lyrics_import_ttml_clear_failed">Nie udało się wyczyścić zaimportowanego tekstu utworu</string>
   <string name="morphe_music_lyrics_import_ttml_stale">Utwór zmienił się podczas importowania pliku</string>
   <string name="morphe_music_lyrics_saved">Zapisano</string>
   <string name="morphe_music_lyrics_written_by">Tekst: %s</string>
@@ -1013,8 +1013,8 @@ Wymagane ciasteczka: SID, HSID, SSID, SAPISID, __Secure-3PAPISID, __Secure-1PAPI
   <string name="morphe_music_lyrics_preview_line_background_translation">Przetłumaczony lub dodatkowy wers w tle</string>
   <string name="morphe_music_lyrics_mediasession_title">Pokaż teksty MediaSession na ekranie blokady</string>
   <string name="morphe_music_lyrics_mediasession_summary">Wyświetla bieżący wers na ekranie blokady, w Android Auto i przez Bluetooth</string>
-  <string name="morphe_music_lyrics_lyricinfo_lockscreen_title">Pokaż teksty lyricInfo na ekranie blokady</string>
-  <string name="morphe_music_lyrics_lyricinfo_lockscreen_summary">Publikuje teksty z czasem w metadanych lyricInfo dla tekstów na ekranie blokady ColorOS (systemy OPPO) oraz innych aplikacji lub modułów odczytujących lyricInfo; niektóre systemy wymagają włączenia tej opcji dla konkretnej nazwy pakietu</string>
+  <string name="morphe_music_lyrics_lyricinfo_lockscreen_title">Pokaż tekst utworu lyricInfo na ekranie blokady</string>
+  <string name="morphe_music_lyrics_lyricinfo_lockscreen_summary">Publikuje zsynchronizowany tekst utworu w metadanych lyricInfo dla tekstów na ekranie blokady w ColorOS (systemy OPPO) oraz innych aplikacji lub modułów odczytujących lyricInfo. Niektóre systemy wymagają włączenia tej funkcji dla konkretnej nazwy pakietu</string>
   <string name="morphe_music_lyrics_miniplayer_title">Pokaż teksty w miniodtwarzaczu</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Wyświetla bieżący wers w miniodtwarzaczu, przenosząc nazwę utworu do podtytułu</string>
   <string name="morphe_music_lyrics_player_live_title">Pokaż tekst na żywo pod tytułem utworu</string>
@@ -1043,7 +1043,7 @@ Wymagane ciasteczka: SID, HSID, SSID, SAPISID, __Secure-3PAPISID, __Secure-1PAPI
   <string name="morphe_music_lyrics_mini_artist_timing_explanation">Tylko dla animacji wielowierszowych. Wyświetlaj każdą klatkę co najmniej przez czas minimalny. Po osiągnięciu czasu maksymalnego przejdź do kolejnego wiersza wykonawcy, nawet jeśli wers tekstu się nie zmienił</string>
   <string name="morphe_music_lyrics_mini_artist_timing_invalid">Wartość minimalna musi wynosić co najmniej 0. Wartość maksymalna musi być większa od 0 i nie mniejsza niż wartość minimalna</string>
   <string name="morphe_music_lyrics_mini_line_limits_title">Limity długości wierszy</string>
-  <string name="morphe_music_lyrics_mini_line_limits_summary">Limity wierszy tekstu i wykonawcy dla zminimalizowanego odtwarzacza i MediaSession oraz waga znaków pełnej szerokości</string>
+  <string name="morphe_music_lyrics_mini_line_limits_summary">Limity wierszy tekstu i wykonawcy dla miniodtwarzacza i MediaSession oraz znaków pełnej szerokości</string>
   <string name="morphe_music_lyrics_mini_line_limits_lyrics">"Limit wiersza tekstu
 Dzieli dłuższe wersy na równe połowy. Wartość 0 wyłącza dzielenie"</string>
   <string name="morphe_music_lyrics_mini_line_limits_artist">"Limit wiersza wykonawcy

@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 여기에는 개인 사용자 ID가 포함되어 있습니다. 이 정보를 공유하려면 주의하세요"</string>
   <string name="morphe_sb_settings_import_successful">설정을 성공적으로 가져왔습니다</string>
   <string name="morphe_sb_settings_import_failed">설정을 가져올 수 없습니다: %s</string>
+  <string name="morphe_sb_settings_import_partial">"일부 설정을 가져올 수 없습니다:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">설정을 내보낼 수 없습니다: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"설정에는 개인적인 SponsorBlock 사용자 아이디가 포함되어 있습니다.
 

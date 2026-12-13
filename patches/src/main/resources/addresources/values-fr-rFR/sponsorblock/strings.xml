@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Cela inclut votre ID utilisateur privé. Veillez à le partager avec précaution"</string>
   <string name="morphe_sb_settings_import_successful">Paramètres importés avec succès</string>
   <string name="morphe_sb_settings_import_failed">Échec de l\'importation : %s</string>
+  <string name="morphe_sb_settings_import_partial">"Certains paramètres n'ont pas pu être importés :
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Échec de l\'exportation : %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Vos paramètres contiennent un ID utilisateur privé SponsorBlock.
 

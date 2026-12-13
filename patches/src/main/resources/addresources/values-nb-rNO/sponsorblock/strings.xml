@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Dette inkluderer din private bruker-ID. Vær sikker på å dele dette med omhu"</string>
   <string name="morphe_sb_settings_import_successful">Innstillinger importert vellykket</string>
   <string name="morphe_sb_settings_import_failed">Import mislyktes: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Noen innstillinger kunne ikke importeres:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Eksport mislyktes: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Dine innstillinger inneholder en privat SponsorBlock-bruker-ID.
 

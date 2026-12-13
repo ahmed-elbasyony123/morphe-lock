@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Incluye tu ID de usuario privado. Compártela con cuidado"</string>
   <string name="morphe_sb_settings_import_successful">Ajustes importados correctamente</string>
   <string name="morphe_sb_settings_import_failed">Error al importar: %s</string>
+  <string name="morphe_sb_settings_import_partial">"No se pudieron importar algunos ajustes:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Error al exportar: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Tus ajustes contienen tu ID de usuario privado de SponsorBlock.
 

@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 यात तुमच्या खाजगी वापरकर्ता ID चा समावेश आहे. हे विचारपूर्वक शेअर केल्याची खात्री करा"</string>
   <string name="morphe_sb_settings_import_successful">सेटिंग्ज यशस्वीरित्या इंपोर्ट केल्या</string>
   <string name="morphe_sb_settings_import_failed">इंपोर्ट करण्यात अपयश: %s</string>
+  <string name="morphe_sb_settings_import_partial">"काही सेटिंग्ज इम्पोर्ट करता आली नाहीत:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">एक्सपोर्ट करण्यात अपयश: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"तुमच्या सेटिंग्जमध्ये खाजगी SponsorBlock युजर आयडी आहे.
 

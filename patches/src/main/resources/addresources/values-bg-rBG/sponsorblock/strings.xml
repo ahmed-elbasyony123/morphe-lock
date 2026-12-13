@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Това включва вашия частен потребителски идентификатор. Уверете се, че споделяте това разумно"</string>
   <string name="morphe_sb_settings_import_successful">Настройките са импортирани успешно</string>
   <string name="morphe_sb_settings_import_failed">Импортирането не успя: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Някои настройки не можаха да бъдат импортирани:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Експортирането не успя: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Настройките ви съдържат личен SponsorBlock потребителски ID.
 

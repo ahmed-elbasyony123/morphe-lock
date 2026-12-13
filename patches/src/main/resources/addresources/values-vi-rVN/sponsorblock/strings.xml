@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Điều này bao gồm ID người dùng riêng tư của bạn. Hãy đảm bảo chia sẻ điều này một cách khôn ngoan"</string>
   <string name="morphe_sb_settings_import_successful">Cài đặt đã được nhập thành công</string>
   <string name="morphe_sb_settings_import_failed">Nhập thất bại: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Một số cài đặt không thể nhập được:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Xuất thất bại: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Cài đặt của bạn chứa mã định danh người dùng SponsorBlock riêng tư.
 

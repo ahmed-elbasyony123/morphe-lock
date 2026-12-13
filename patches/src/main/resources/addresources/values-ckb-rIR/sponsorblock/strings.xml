@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 ئەمە ناسنامەی بەکارهێنەری تایبەتی تۆ لەخۆدەگرێت. دڵنیابە لەوەی ئەمە بە ژیری هاوبەش بکەیت"</string>
   <string name="morphe_sb_settings_import_successful">ڕێکخستنەکان بە سەرکەوتوویی هاوردەکران</string>
   <string name="morphe_sb_settings_import_failed">هاواردنی %s سەرکەوتوو نەبوو</string>
+  <string name="morphe_sb_settings_import_partial">"هەندێک لە ڕێکخستنەکان نەتوانرا 가져بکڕدرێن:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">هەناردەکردن سەرکەوتوو نەبوو: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"ڕێکخستنەکانت ناسنامەی بەکارهێنەری تایبەتی SponsorBlock تێدایە.
 

@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Ова го вклучува вашиот приватен ID на корисник. Бидете внимателни при споделувањето"</string>
   <string name="morphe_sb_settings_import_successful">Поставките се увезени успешно</string>
   <string name="morphe_sb_settings_import_failed">Неуспешно увезување: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Некои поставки не можеа да се увезат:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Неуспешен извоз: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Вашите поставки содржат приватен ID на корисник на SponsorBlock.
 

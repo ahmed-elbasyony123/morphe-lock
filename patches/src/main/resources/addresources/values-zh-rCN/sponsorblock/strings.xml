@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 配置中包含您的私人用户 ID。请务必谨慎共享"</string>
   <string name="morphe_sb_settings_import_successful">设置导入成功</string>
   <string name="morphe_sb_settings_import_failed">导入失败：%s</string>
+  <string name="morphe_sb_settings_import_partial">"部分设置无法导入：
+%s"</string>
   <string name="morphe_sb_settings_export_failed">导出失败：%s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"您的设置包含 SponsorBlock 私人用户 ID。
 

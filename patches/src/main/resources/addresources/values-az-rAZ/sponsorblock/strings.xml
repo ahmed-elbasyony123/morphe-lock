@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Bu şəxsi istifadəçi kimliyinizi saxlayır. Bunu düşünülmüş şəkildə paylaşdığınıza əmin olun"</string>
   <string name="morphe_sb_settings_import_successful">Tənzimləmələr uğurla idxal edildi</string>
   <string name="morphe_sb_settings_import_failed">İdxal etmək olmadı: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Bəzi parametrlər idxal edilə bilmədi:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">İxrac etmək olmadı: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Tənzimləmələriniz şəxsi SponsorBlock istifadəçi kimliyini ehtiva edir.
 

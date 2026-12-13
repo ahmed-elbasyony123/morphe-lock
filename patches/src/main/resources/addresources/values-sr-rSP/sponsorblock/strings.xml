@@ -79,6 +79,8 @@ Second \"item\" text"</string>
   <string name="morphe_sb_settings_ie_summary_warning">"Ваша JSON конфигурација SponsorBlock-а која се може увезти/извести у Morphe и друге платформе SponsorBlock-а. Ово укључује ваш приватни кориснички ИД. Будите пажљиви при дељењу овога"</string>
   <string name="morphe_sb_settings_import_successful">Подешавања су успешно увезена</string>
   <string name="morphe_sb_settings_import_failed">Неуспешан увоз: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Неке поставке нису могле бити увезене:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Неуспешан извоз: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Ваша подешавања садрже приватни SponsorBlock кориснички ID.
 

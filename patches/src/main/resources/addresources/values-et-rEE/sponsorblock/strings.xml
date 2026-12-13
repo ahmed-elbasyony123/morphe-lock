@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Selle hulgas on teie privaatne kasutaja ID. Jagage seda targalt"</string>
   <string name="morphe_sb_settings_import_successful">Seaded imporditi edukalt</string>
   <string name="morphe_sb_settings_import_failed">Importimine ebaõnnestus: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Mõningaid seadeid ei õnnestunud importida:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Eksportimine ebaõnnestus: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Teie seadistused sisaldavad privaatset SponsorBlock kasutaja ID-d.
 

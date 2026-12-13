@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Hii inajumuisha ID yako binafsi ya mtumiaji. Hakikisha unashiriki hii kwa busara"</string>
   <string name="morphe_sb_settings_import_successful">Mipangilio imeingizwa kwa mafanikio</string>
   <string name="morphe_sb_settings_import_failed">Imeshindwa kuingiza: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Baadhi ya mipangilio haikuweza kuagizwa:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Imeshindwa kusafirisha: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Mipangilio yako ina ID ya siri ya mtumiaji wa SponsorBlock.
 

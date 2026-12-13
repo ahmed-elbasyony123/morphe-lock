@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 इसमें आपकी निजी उपयोगकर्ता आईडी शामिल है। सुनिश्चित करें कि आप इसे सोच-समझकर साझा करें"</string>
   <string name="morphe_sb_settings_import_successful">सेटिंग्स सफलतापूर्वक आयात की गईं</string>
   <string name="morphe_sb_settings_import_failed">आयात करने में विफल: %s</string>
+  <string name="morphe_sb_settings_import_partial">"कुछ सेटिंग्स इम्पोर्ट नहीं की जा सकीं:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">निर्यात करने में विफल: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"आपकी सेटिंग्स में निजी SponsorBlock उपयोगकर्ता आईडी है।
 

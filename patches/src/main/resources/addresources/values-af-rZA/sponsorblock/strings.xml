@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Dit sluit jou privaat gebruikers-ID in. Wees seker om dit verstandig te deel"</string>
   <string name="morphe_sb_settings_import_successful">Instellings suksesvol geïmporteer</string>
   <string name="morphe_sb_settings_import_failed">Kon nie invoer nie: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Sommige instellings kon nie geïmporteer word nie:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Kon nie uitvoer nie: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Jou instellings bevat 'n privaat SponsorBlock-gebruikers-ID.
 

@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Honek zure erabiltzaile-ID pribatua dakar. Ziurtatu arduraz partekatzen duzula"</string>
   <string name="morphe_sb_settings_import_successful">Konfigurazioa ongi inportatu da</string>
   <string name="morphe_sb_settings_import_failed">Inportatzeak huts egin du: %s</string>
+  <string name="morphe_sb_settings_import_partial">"configuringazio batzuk ezin izan dira importatu:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Esportatzea huts egin du: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Zure konfigurazioak SponsorBlock erabiltzaile-ID pribatu bat dauka.
 

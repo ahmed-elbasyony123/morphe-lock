@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 ይህ የግል ተጠቃሚ መታወቂያዎን ያካትታል። ይህንን በጥንቃቄ ያጋሩ"</string>
   <string name="morphe_sb_settings_import_successful">ቅንብሮች በተሳካ ሁኔታ ገብተዋል</string>
   <string name="morphe_sb_settings_import_failed">ማስገባት አልተቻለም: %s</string>
+  <string name="morphe_sb_settings_import_partial">"አንዳንድ ቅንብሮች ወደ ውስጥ ሊገቡ አልቻሉም፦
+%s"</string>
   <string name="morphe_sb_settings_export_failed">ለመላክ አልተቻለም: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"የእርስዎ ቅንብሮች የግል SponsorBlock የተጠቃሚ መታወቂያ ይዘውበታል።
 

@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Бул жерге сиздин жеке колдонуучу ID'ңыз кирет. Бул маалыматты этияттык менен бөлүшүңүз"</string>
   <string name="morphe_sb_settings_import_successful">Жөндөөлөр ийгиликтүү импортталды</string>
   <string name="morphe_sb_settings_import_failed">Импорттоо мүмкүн болгон жок: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Кээ бир жөндөөлөр импорттолоなかった:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Экспорттоо мүмкүн болгон жок: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Сиздин жөндөөлөрүңүздө жеке SponsorBlock колдонуучу ID'си камтылган.
 

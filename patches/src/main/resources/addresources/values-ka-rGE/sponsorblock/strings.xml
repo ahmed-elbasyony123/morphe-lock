@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 ეს მოიცავს თქვენს პირად მომხმარებლის ID-ს. ფრთხილად გააზიარეთ"</string>
   <string name="morphe_sb_settings_import_successful">პარამეტრები წარმატებით იქნა იმპორტირებული</string>
   <string name="morphe_sb_settings_import_failed">იმპორტი ვერ მოხერხდა: %s</string>
+  <string name="morphe_sb_settings_import_partial">"ზოგიერთი პარამეტრის იმპორტი ვერ მოხერხდა:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">ექსპორტი ვერ მოხერხდა: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"თქვენი პარამეტრები შეიცავს SponsorBlock-ის პირადი მომხმარებლის ID-ს.
 

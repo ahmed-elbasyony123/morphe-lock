@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Isto inclui o seu ID de utilizador privado. Tenha cuidado ao partilhar isto"</string>
   <string name="morphe_sb_settings_import_successful">Definições importadas com sucesso</string>
   <string name="morphe_sb_settings_import_failed">Falha ao importar: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Algumas configurações não puderam ser importadas:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Falha ao exportar: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"As suas definições contêm um ID de utilizador SponsorBlock privado.
 

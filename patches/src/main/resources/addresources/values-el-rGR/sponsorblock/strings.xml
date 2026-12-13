@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Αυτό περιλαμβάνει το ιδιωτικό σας αναγνωριστικό χρήστη. Βεβαιωθείτε ότι το μοιράζεστε με σύνεση"</string>
   <string name="morphe_sb_settings_import_successful">Οι ρυθμίσεις εισήχθησαν επιτυχώς</string>
   <string name="morphe_sb_settings_import_failed">Η εισαγωγή απέτυχε: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Ορισμένες ρυθμίσεις δεν μπορούσαν να εισαχθούν:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Η εξαγωγή απέτυχε: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Οι ρυθμίσεις σας περιέχουν ένα ιδιωτικό αναγνωριστικό χρήστη SponsorBlock.
 

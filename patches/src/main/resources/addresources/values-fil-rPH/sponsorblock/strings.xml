@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Kabilang dito ang iyong pribadong user ID. Siguraduhing ibahagi ito nang may pag-iingat"</string>
   <string name="morphe_sb_settings_import_successful">Matagumpay na na-import ang mga setting</string>
   <string name="morphe_sb_settings_import_failed">Nabigong i-import: %s</string>
+  <string name="morphe_sb_settings_import_partial">"May ilang mga setting ang hindi maimport:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Nabigong i-export: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Ang iyong mga setting ay naglalaman ng pribadong SponsorBlock user ID.
 

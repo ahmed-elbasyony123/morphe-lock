@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Bu sizning shaxsiy foydalanuvchi identifikatoringizni o'z ichiga oladi. Bunga ehtiyot bo'ling"</string>
   <string name="morphe_sb_settings_import_successful">Sozlamalar muvaffaqiyatli import qilindi</string>
   <string name="morphe_sb_settings_import_failed">Import qilish mumkin emas: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Ba'zi sozlamalarni import qilib bo'lmadi:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Eksport qilish mumkin emas: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Sozlamalaringizda shaxsiy SponsorBlock foydalanuvchi ID-si mavjud.
 

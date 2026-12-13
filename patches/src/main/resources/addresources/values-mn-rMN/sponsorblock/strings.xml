@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Үүнд таны хувийн хэрэглэгчийн ID багтсан байгаа. Үүнийг болгоомжтой хуваалцаарай"</string>
   <string name="morphe_sb_settings_import_successful">Тохиргоог амжилттай импортлолоо</string>
   <string name="morphe_sb_settings_import_failed">Импортлоход алдаа гарлаа: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Зарим тохиргоог импортлож чадсангүй:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Экспортлоход алдаа гарлаа: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Таны тохиргоонд SponsorBlock-ийн хувийн хэрэглэгчийн ID багтсан байна.
 

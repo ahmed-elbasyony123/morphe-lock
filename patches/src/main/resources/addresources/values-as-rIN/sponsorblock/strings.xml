@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 ইয়াত আপোনাৰ ব্যক্তিগত ইউজাৰ ID অন্তৰ্ভুক্ত থাকে। ইয়াক সাৱধানে শ্বেয়াৰ কৰক"</string>
   <string name="morphe_sb_settings_import_successful">ছেটিংছসমূহ সফলতাৰে আমদানি কৰা হৈছে</string>
   <string name="morphe_sb_settings_import_failed">আমদানি কৰাত ব্যৰ্থ হৈছে: %s</string>
+  <string name="morphe_sb_settings_import_partial">"কিছু ছেটিং ইমপোর্ট কৰিব পৰা নগ’ল:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">এক্সপোর্ট কৰাত ব্যৰ্থ হৈছে: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"আপোনাৰ ছেটিংছত এটা ব্যক্তিগত SponsorBlock ব্যৱহাৰকাৰী ID আছে।
 

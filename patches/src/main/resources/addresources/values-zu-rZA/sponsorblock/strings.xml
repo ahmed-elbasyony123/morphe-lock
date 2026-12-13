@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Lokhu kufaka i-user ID yakho eyimfihlo. Qiniseka ukuthi uyihlanganyela ngokuhlakanipha"</string>
   <string name="morphe_sb_settings_import_successful">Izilungiselelo zenziwe ngempumelelo</string>
   <string name="morphe_sb_settings_import_failed">Kuhleleke ukungenisa: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Izinto ezithile zezilungiselelo azikwazanga ukungeniswa:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Sihlulekile ukukhipha: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Izilungiselelo zakho ziqukethe i-SponsorBlock user ID eyimfihlo.
 

@@ -82,6 +82,8 @@ Second \"item\" text"</string>
 تأكد من مشاركته بحكمة"</string>
   <string name="morphe_sb_settings_import_successful">تم استيراد الإعدادات بنجاح</string>
   <string name="morphe_sb_settings_import_failed">فشل استيراد: %s</string>
+  <string name="morphe_sb_settings_import_partial">"تعذر استيراد بعض الإعدادات:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">فشل تصدير: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"تحتوي إعداداتك على معرف مستخدم خاص لـ SponsorBlock.
 

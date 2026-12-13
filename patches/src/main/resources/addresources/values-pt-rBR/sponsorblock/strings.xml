@@ -79,6 +79,8 @@ Second \"item\" text"</string>
   <string name="morphe_sb_settings_ie_summary_warning">"Sua configuração JSON do SponsorBlock que pode ser importada/exportada para o Morphe e outras plataformas do SponsorBlock. Isso inclui sua identificação de usuário privada. Certifique-se de compartilhar isso sabiamente"</string>
   <string name="morphe_sb_settings_import_successful">Configurações importadas com sucesso</string>
   <string name="morphe_sb_settings_import_failed">Falha ao importar: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Algumas configurações não puderam ser importadas:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Falha ao exportar: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Suas configurações contêm um ID de usuário SponsorBlock privado.
 

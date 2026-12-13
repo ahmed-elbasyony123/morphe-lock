@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Tajā ietilpst jūsu privātais lietotāja ID. Esiet piesardzīgi, kopīgojot šo informāciju"</string>
   <string name="morphe_sb_settings_import_successful">Iestatījumi veiksmīgi importēti</string>
   <string name="morphe_sb_settings_import_failed">Importēšana neizdevās: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Dažas iestatījumus neizdevās importēt:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Eksportēšana neizdevās: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Jūsu iestatījumos ir privāts SponsorBlock lietotāja ID.
 

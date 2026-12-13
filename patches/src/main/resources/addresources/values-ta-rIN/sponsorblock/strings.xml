@@ -30,6 +30,8 @@ Second \"item\" text"</string>
   <string name="morphe_sb_chapters_sheet_title">அத்தியாயங்கள்</string>
   <string name="morphe_sb_offline_segments_title">பதிவிறக்கம் செய்யப்பட்ட வீடியோக்களின் பகுதிகளைச் சேமிக்கவும்</string>
   <string name="morphe_sb_offline_segments_summary">ஆஃப்லைனில் இருக்கும்போது பதிவிறக்கம் செய்யப்பட்ட வீடியோக்களின் சில பகுதிகளைத் தவிர்க்க அனுமதிக்கிறது</string>
+  <string name="morphe_sb_settings_import_partial">"சில அமைப்புகளை இறக்குமதி செய்ய முடியவில்லை:
+%s"</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"உங்கள் அமைப்புகளில் ஒரு தனிப்பட்ட SponsorBlock பயனர் ஐடி உள்ளது.
 
 உங்கள் பயனர் ஐடி ஒரு கடவுச்சொல்லைப் போன்றது, அதை ஒருபோதும் பகிரக்கூடாது"</string>

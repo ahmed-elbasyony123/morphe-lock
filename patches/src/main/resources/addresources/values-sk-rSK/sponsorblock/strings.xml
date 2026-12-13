@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 Tieto informácie zahŕňajú aj vaše súkromné používateľské ID. Buďte pri jej zdieľaní opatrní"</string>
   <string name="morphe_sb_settings_import_successful">Nastavenia boli úspešne importované</string>
   <string name="morphe_sb_settings_import_failed">Import zlyhal: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Niektoré nastavenia sa nepodarilo importovať:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Export zlyhal: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Nastavenia obsahujú aj vaše súkromné ID používateľa SponsorBlock.
 

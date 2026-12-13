@@ -80,6 +80,8 @@ Second \"item\" text"</string>
 Tato konfigurace zahrnuje i vaše soukromé uživatelské ID. Buďte opatrní při jejím sdílení"</string>
   <string name="morphe_sb_settings_import_successful">Nastavení bylo úspěšně importováno</string>
   <string name="morphe_sb_settings_import_failed">Nepodařilo se importovat: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Některá nastavení nešlo importovat:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Nepodařilo se exportovat: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Vaše nastavení obsahuje privátní SponsorBlock uživatelské ID.
 

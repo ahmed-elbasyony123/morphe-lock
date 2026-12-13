@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 To vključuje vaš zasebni ID uporabnika. Bodite previdni pri delitvi tega"</string>
   <string name="morphe_sb_settings_import_successful">Nastavitve so bile uspešno uvožene</string>
   <string name="morphe_sb_settings_import_failed">Uvoz je spodletel: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Nekatere nastavitve niso bile uvožene:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Izvoz je spodletel: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Vaše nastavitve vsebujejo zasebni uporabniški ID SponsorBlock.
 

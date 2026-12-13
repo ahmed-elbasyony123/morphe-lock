@@ -81,6 +81,8 @@ Second \"item\" text"</string>
 این پیکربندی شامل شناسهٔ کاربری خصوصی شماست. حتماً آن را هوشمندانه به اشتراک بگذارید"</string>
   <string name="morphe_sb_settings_import_successful">تنظیمات با موفقیت وارد شدند</string>
   <string name="morphe_sb_settings_import_failed">واردکردن ناموفق بود: %s</string>
+  <string name="morphe_sb_settings_import_partial">"برخی از تنظیمات وارد نشدند:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">صادرکردن ناموفق بود: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"تنظیمات شما شامل شناسهٔ کاربری خصوصی SponsorBlock است.
 

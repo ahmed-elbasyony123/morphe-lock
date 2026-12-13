@@ -288,6 +288,8 @@ Batareya optimallaşmaları dəyişdirilməsə, görə bilərsiniz:
   <!-- misc.crashlog.crashLogPatch -->
   <string name="morphe_crash_log_saved_documents">Çökmə qeydi istifadəçi sənədlərində saxlanıldı: %s</string>
   <string name="morphe_crash_log_saved">Çökmə qeydi saxlanıldı: %s</string>
+  <string name="morphe_crash_log_native_saved_documents">Yerli qəza qeydi istifadəçi sənədlərində saxlanıldı: %s</string>
+  <string name="morphe_crash_log_native_saved">Yerli qəza qeydi saxlanıldı: %s</string>
   <!-- Default video quality of YouTube, YouTube Music and Reddit -->
   <!-- Translations should match the language used in 'morphe_custom_playback_speeds_auto'. -->
   <string name="morphe_video_quality_default_entry_1">Avtomatik</string>

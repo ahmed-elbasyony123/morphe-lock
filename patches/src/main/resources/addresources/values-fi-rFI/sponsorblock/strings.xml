@@ -79,6 +79,8 @@ Second \"item\" text"</string>
   <string name="morphe_sb_settings_ie_summary_warning">"SponsorBlockin JSON-konfiguraatiosi, joka voidaan tuoda/viedä Morpheiin ja muihin SponsorBlock-alustoihin. Tämä sisältää yksityisen UserID:si. Jaa tämä harkiten"</string>
   <string name="morphe_sb_settings_import_successful">Asetusten tuonti onnistui</string>
   <string name="morphe_sb_settings_import_failed">Tuonti epäonnistui: %s</string>
+  <string name="morphe_sb_settings_import_partial">"Joitakin asetuksia ei voitu tuoda:
+%s"</string>
   <string name="morphe_sb_settings_export_failed">Vienti epäonnistui: %s</string>
   <string name="morphe_sb_settings_morphe_export_user_id_warning">"Asetuksissasi on yksityinen SponsorBlock-käyttäjä ID.
 
